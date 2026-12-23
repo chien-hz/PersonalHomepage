@@ -9,21 +9,15 @@
 
 ## 预览
 
-本地已启动预览服务：
-
-```text
-http://127.0.0.1:4173
-```
-
-也可以直接双击打开 `index.html`。不需要构建，没有第三方依赖，所有插画与图标都是内联 SVG / CSS 绘制，离线可用。
-
-如果你想重新启动一个本地服务：
+仓库文件可以直接下载后打开 `index.html`，无需安装依赖。也可以启动一个本地服务：
 
 ```bash
 # 在项目根目录
 python3 -m http.server 4173
 # 然后打开 http://127.0.0.1:4173
 ```
+
+不需要构建，没有第三方依赖，所有插画与图标都是内联 SVG / CSS 绘制，离线可用。
 
 ## 文件结构
 
@@ -106,10 +100,10 @@ python3 -m http.server 4173
 这是一个纯静态站点，可以直接部署到：
 
 - Vercel / Netlify / Cloudflare Pages：根目录即发布目录，无构建命令。
-- GitHub Pages：把文件放在仓库根目录或 `docs/`。
+- GitHub Pages：在仓库 `Settings → Pages` 中选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`。保存后通常可通过 `https://chien-hz.github.io/PersonalHomepage/` 访问。
 - 任何支持静态文件的服务器或对象存储。
 
-部署后请务必把 canonical、OG/Twitter 图片和 RSS 中的 `whiteo.studio` 替换成你的真实域名。
+部署后请务必把 canonical、OG/Twitter 图片和 RSS 中的 `whiteo.studio` 替换成你的真实域名（例如 GitHub Pages 地址）。
 
 ## 备注
 
