@@ -1,0 +1,1299 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whiteo® — 白鸥 / makes things.</title>
+  <meta name="description" content="Whiteo（白鸥）的个人网站。工程师、设计师、开源创作者，做有用的工具，也做好看的东西。">
+  <meta name="theme-color" content="#fffcf4">
+  <meta name="author" content="Whiteo">
+  <link rel="canonical" href="https://whiteo.studio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Whiteo® — makes things.">
+  <meta property="og:description" content="工程师 / 设计师 / 开源创作者。做有用的工具，也做好看的东西。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://whiteo.studio/">
+  <meta property="og:site_name" content="Whiteo®">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://whiteo.studio/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Whiteo® makes things. 创意插画与网格纸背景。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Whiteo® — makes things.">
+  <meta name="twitter:description" content="工程师 / 设计师 / 开源创作者。做有用的工具，也做好看的东西。">
+  <meta name="twitter:image" content="https://whiteo.studio/assets/og-cover.png">
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      .tabbar { display: none; }
+      .tab-panel[hidden] { display: block !important; margin-bottom: 80px; }
+    </style>
+  </noscript>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- Reusable illustrations & icons -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="mascot-face" viewBox="0 0 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="50" cy="58" r="32" fill="#fffdf7"/>
+        <path d="M33 27 C35 12 47 10 50 21 C55 10 67 13 67 28"/>
+        <path d="M40 54 C35 64 38 72 47 73"/>
+        <path d="M60 54 C65 64 62 72 53 73"/>
+        <circle cx="36" cy="56" r="12" fill="#fffdf7"/>
+        <circle cx="64" cy="56" r="12" fill="#fffdf7"/>
+        <path d="M48 56 h4"/>
+        <path d="M24 56 C16 50 17 63 25 62"/>
+        <path d="M76 56 C84 50 83 63 75 62"/>
+        <circle cx="35" cy="57" r="2.4" fill="currentColor" stroke="none"/>
+        <circle cx="65" cy="57" r="2.4" fill="currentColor" stroke="none"/>
+        <path d="M43 71 Q50 78 58 70"/>
+      </g>
+    </symbol>
+
+    <symbol id="hero-scene" viewBox="0 0 380 500">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <!-- ground shadow -->
+        <ellipse cx="245" cy="487" rx="123" ry="10" fill="#1a1a1a" stroke="none" opacity=".07"/>
+
+        <!-- cat -->
+        <path d="M283 451 C256 456 247 430 262 416" fill="none" stroke="#e9b54d" stroke-width="15"/>
+        <ellipse cx="323" cy="451" rx="43" ry="36" fill="#f3c05a"/>
+        <ellipse cx="307" cy="448" rx="20" ry="27" fill="#fffdf7" stroke="none"/>
+        <ellipse cx="299" cy="477" rx="12" ry="7" fill="#fffdf7"/>
+        <ellipse cx="339" cy="476" rx="12" ry="7" fill="#fffdf7"/>
+        <path d="M288 382 L279 350 L306 369 Z" fill="#f3c05a"/>
+        <path d="M331 378 L345 350 L347 383 Z" fill="#f3c05a"/>
+        <path d="M291 379 L285 360 L300 371 Z" fill="#f8d99e" stroke="none"/>
+        <path d="M335 376 L342 360 L343 379 Z" fill="#f8d99e" stroke="none"/>
+        <circle cx="312" cy="400" r="31" fill="#f3c05a"/>
+        <path d="M309 370 C314 380 310 394 305 399 C300 390 302 376 309 370 Z" fill="#fffdf7" stroke="none"/>
+        <ellipse cx="305" cy="409" rx="15" ry="11" fill="#fffdf7" stroke="none"/>
+        <circle cx="301" cy="397" r="3.2" fill="#1a1a1a" stroke="none"/>
+        <circle cx="325" cy="397" r="3.2" fill="#1a1a1a" stroke="none"/>
+        <circle cx="302" cy="396" r="1" fill="#fff" stroke="none"/>
+        <circle cx="326" cy="396" r="1" fill="#fff" stroke="none"/>
+        <path d="M306 406 l4 2 -4 2 Z" fill="#1a1a1a" stroke="none"/>
+        <path d="M306 410 v3 M306 413 q-3 4 -7 1 M306 413 q3 4 7 1"/>
+        <path d="M287 404 L275 401 M288 410 L276 413 M334 404 L347 400 M334 410 L346 414" stroke-width="2.2"/>
+
+        <!-- character legs and shoes -->
+        <path d="M141 326 C139 371 132 432 127 470 L151 474 C158 436 165 378 168 331 Z" fill="#fffdf7"/>
+        <path d="M170 329 C175 374 184 430 189 468 L211 471 C209 430 202 369 195 326 Z" fill="#fffdf7"/>
+        <path d="M126 468 C112 470 102 478 104 486 C108 492 140 491 150 486 C155 480 152 474 150 471 Z" fill="#fffdf7"/>
+        <path d="M190 467 C201 470 217 475 223 482 C228 487 224 492 214 493 C198 495 185 492 184 487 Z" fill="#fffdf7"/>
+        <path d="M111 483 C120 485 138 485 148 482 M193 485 C200 488 211 488 220 485" stroke-width="2" opacity=".55"/>
+
+        <!-- torso -->
+        <path d="M122 218 C137 208 180 207 197 217 C201 250 204 284 208 325 C182 337 146 338 120 327 C112 286 114 249 122 218 Z" fill="#fffdf7"/>
+        <path d="M143 218 C151 227 170 229 181 218" />
+        <path d="M139 262 v22 M143 262 v22" opacity=".15" stroke-width="2"/>
+        <path d="M160 260 L164 271 L176 272 L167 280 L170 291 L160 284 L150 290 L153 279 L144 271 L156 270 Z" fill="#ffdf85" stroke-width="2.2"/>
+
+        <!-- arms -->
+        <path d="M122 218 C105 225 94 241 92 258 C97 267 108 271 117 264 L124 243 Z" fill="#fffdf7"/>
+        <path d="M101 264 C103 282 106 298 119 310" stroke-width="3.2"/>
+        <ellipse cx="124" cy="314" rx="7" ry="5" fill="#fffdf7" stroke-width="2.8"/>
+        <path d="M196 218 C214 224 230 238 233 255 C229 265 217 269 207 262 L196 243 Z" fill="#fffdf7"/>
+        <path d="M226 262 C235 288 227 321 214 347" stroke-width="3.2"/>
+        <ellipse cx="212" cy="352" rx="7" ry="6" fill="#fffdf7" stroke-width="2.8"/>
+
+        <!-- neck and head -->
+        <path d="M148 207 L148 225 M172 207 L172 225" stroke-width="2.6"/>
+        <circle cx="86" cy="149" r="11" fill="#fffdf7"/>
+        <circle cx="234" cy="149" r="11" fill="#fffdf7"/>
+        <circle cx="160" cy="142" r="73" fill="#fffdf7"/>
+        <path d="M156 70 C157 50 169 42 183 43 M153 69 C141 53 129 49 119 51 M169 70 C181 57 192 58 200 64"/>
+        <path d="M86 147 C74 138 73 159 86 166 M234 147 C246 138 247 159 234 166"/>
+        <circle cx="133" cy="148" r="24" fill="#fffdf7"/>
+        <circle cx="187" cy="148" r="24" fill="#fffdf7"/>
+        <path d="M157 147 H163"/>
+        <path d="M109 143 L84 145 M211 143 L236 145"/>
+        <circle cx="131" cy="149" r="3.6" fill="#1a1a1a" stroke="none"/>
+        <circle cx="185" cy="149" r="3.6" fill="#1a1a1a" stroke="none"/>
+        <circle cx="132" cy="148" r="1.1" fill="#fff" stroke="none"/>
+        <circle cx="186" cy="148" r="1.1" fill="#fff" stroke="none"/>
+        <path d="M158 163 q4 3 8 0"/>
+        <path d="M148 178 Q160 190 174 177"/>
+        <ellipse cx="115" cy="176" rx="8" ry="4" fill="#ffdf85" stroke="none" opacity=".55"/>
+        <ellipse cx="205" cy="176" rx="8" ry="4" fill="#ffdf85" stroke="none" opacity=".55"/>
+
+        <!-- sparkles -->
+        <path d="M285 68 L290 84 L306 89 L290 94 L285 110 L280 94 L264 89 L280 84 Z" fill="#ffdf85" stroke-width="2"/>
+        <path d="M250 135 l4 8 8 4 -8 4 -4 8 -4 -8 -8 -4 8 -4 Z" fill="#ffdf85" stroke-width="1.8"/>
+      </g>
+    </symbol>
+
+    <symbol id="spark" viewBox="0 0 24 24">
+      <path d="M12 0 C13.5 7 17 10.5 24 12 C17 13.5 13.5 17 12 24 C10.5 17 7 13.5 0 12 C7 10.5 10.5 7 12 0 Z" fill="currentColor"/>
+    </symbol>
+
+    <!-- product icons -->
+    <symbol id="icon-studio" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#1a1a1a"/>
+      <circle cx="37" cy="12" r="3" fill="#ffdf85"/>
+      <path d="M18 14.5 35 24 18 33.5 Z" fill="#fffdf7"/>
+      <path d="M23 24h12" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-slide" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#1a1a1a"/>
+      <rect x="11" y="12" width="26" height="17" rx="3" fill="#fffdf7"/>
+      <rect x="14.5" y="17" width="10" height="7" rx="1.5" fill="#ffdf85"/>
+      <rect x="11" y="33" width="16" height="3" rx="1.5" fill="#8d8b84"/>
+      <rect x="30" y="33" width="7" height="3" rx="1.5" fill="#8d8b84"/>
+    </symbol>
+    <symbol id="icon-ui" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#ffdf85"/>
+      <rect x="10" y="11" width="28" height="26" rx="4" fill="#fffdf7" stroke="#1a1a1a" stroke-width="2.4"/>
+      <rect x="14" y="15" width="9" height="8" rx="1.5" fill="#ffdf85" stroke="#1a1a1a" stroke-width="2"/>
+      <rect x="26" y="15" width="8" height="8" rx="1.5" fill="#1a1a1a"/>
+      <path d="M14 29h20" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-book" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#ffdf85"/>
+      <path d="M14 11h20a3 3 0 0 1 3 3v22l-13-5-13 5V14a3 3 0 0 1 3-3Z" fill="#fffdf7" stroke="#1a1a1a" stroke-width="2.4"/>
+      <path d="M24 14v14" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M27 18h6M27 23h4" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-atlas" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#1a1a1a"/>
+      <path d="M24 10 C26 18 29 21 37 24 C29 27 26 30 24 38 C22 30 19 27 11 24 C19 21 22 18 24 10 Z" fill="#ffdf85"/>
+      <circle cx="36" cy="36" r="3" fill="#fffdf7"/>
+    </symbol>
+    <symbol id="icon-selector" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#edeae0"/>
+      <rect x="10" y="11" width="19" height="13" rx="2" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+      <rect x="20" y="22" width="18" height="14" rx="2" fill="none" stroke="#2e9b57" stroke-width="2"/>
+      <path d="M27 25.5 36 29.5 31.5 31 30 35.5 Z" fill="#1a1a1a"/>
+      <circle cx="20" cy="22" r="3" fill="#2e9b57" stroke="#edeae0" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="icon-notch" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#1a1a1a"/>
+      <path d="M18 0h12v5a7 7 0 0 1-7 7h-5V0Z" fill="#000"/>
+      <rect x="11" y="18" width="26" height="21" rx="5" fill="#fffdf7"/>
+      <path d="M16 25h12M16 30h8" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="31" cy="31" r="3" fill="#ffdf85"/>
+    </symbol>
+    <symbol id="icon-find" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#fffdf7" stroke="#dedace" stroke-width="1.5"/>
+      <circle cx="21" cy="21" r="9" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+      <path d="m28 28 8 8" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="21" cy="21" r="3" fill="#ffdf85"/>
+    </symbol>
+    <symbol id="icon-git" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="13" fill="#1a1a1a"/>
+      <circle cx="15" cy="12" r="4" fill="#fffdf7"/>
+      <circle cx="15" cy="36" r="4" fill="#fffdf7"/>
+      <circle cx="33" cy="22" r="4" fill="#ffdf85"/>
+      <path d="M15 16v16 M15 23h8c6 0 6 0 10 0" stroke="#fffdf7" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- social icons -->
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.95.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.34.95.1-.74.4-1.24.73-1.53-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.73.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.35.78 1.05.78 2.12v3.14c0 .31.2.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.5 11.24h-6.657l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2.5" y="5" width="19" height="14" rx="2.5"/>
+        <path d="m3.5 7 8.5 6.5L20.5 7"/>
+      </g>
+    </symbol>
+    <symbol id="icon-rss" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+        <circle cx="5.5" cy="18.5" r="1.6" fill="currentColor" stroke="none"/>
+        <path d="M4.5 10.5a9 9 0 0 1 9 9M4.5 5a14.5 14.5 0 0 1 14.5 14.5"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <aside class="page-rail" aria-hidden="true">
+    <span class="rail-label">SCROLL</span>
+    <span class="rail-track"><span class="rail-fill"></span></span>
+    <span class="rail-num" id="railNum">00</span>
+  </aside>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Whiteo 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>WHITEO<sup>®</sup></span>
+      </a>
+      <div class="header-actions">
+        <span class="status"><i aria-hidden="true"></i>OPEN FOR WORK</span>
+        <a class="header-link" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+          <svg class="header-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>
+          <span>GITHUB</span><span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner wrap">
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-line"><span class="hero-word">Whiteo<sup>®</sup></span></span>
+          <span class="hero-line">makes</span>
+          <span class="hero-line">things.</span>
+        </h1>
+
+        <div class="hero-illustration" aria-hidden="true">
+          <svg viewBox="0 0 380 500"><use href="#hero-scene"></use></svg>
+        </div>
+
+        <div class="hero-meta">
+          <span class="hero-name">白 鸥</span>
+          <span class="hero-role">ENGINEER / DESIGNER / OPEN-SOURCE</span>
+        </div>
+
+        <a class="scroll-cue" href="#work">
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+          <span>往下滑</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="works" id="work" aria-label="更多内容">
+      <div class="wrap">
+        <div class="works-head">
+          <span class="ghost-number" aria-hidden="true">01</span>
+          <div class="tabbar" role="tablist" aria-label="内容分类">
+            <button class="tab" type="button" role="tab" id="tab-products" aria-selected="true" aria-controls="panel-products" tabindex="0" data-panel="panel-products" data-hash="work">产品</button>
+            <button class="tab" type="button" role="tab" id="tab-skills" aria-selected="false" aria-controls="panel-skills" tabindex="-1" data-panel="panel-skills" data-hash="skills">Skills</button>
+            <button class="tab" type="button" role="tab" id="tab-writing" aria-selected="false" aria-controls="panel-writing" tabindex="-1" data-panel="panel-writing" data-hash="writing">文章</button>
+            <button class="tab" type="button" role="tab" id="tab-about" aria-selected="false" aria-controls="panel-about" tabindex="-1" data-panel="panel-about" data-hash="about">关于我</button>
+            <button class="tab" type="button" role="tab" id="tab-collaborate" aria-selected="false" aria-controls="panel-collaborate" tabindex="-1" data-panel="panel-collaborate" data-hash="collaborate">交流</button>
+          </div>
+        </div>
+
+        <div class="panels">
+          <section class="tab-panel" id="panel-products" role="tabpanel" aria-labelledby="tab-products" tabindex="0">
+            <h2 class="sr-only">产品</h2>
+            <div class="product-list">
+              <article class="product-card" aria-labelledby="product-studio-title">
+                <div class="product-visual visual--studio" aria-hidden="true">
+                  <div class="mock studio-mock">
+                    <div class="mock-bar studio-bar">
+                      <span class="traffic"><i></i><i></i><i></i></span>
+                      <span class="mock-app">Whiteo Studio</span>
+                      <span class="studio-export">导出</span>
+                    </div>
+                    <div class="studio-stage">
+                      <div class="studio-float">
+                        <div class="studio-float-head"><span>产品演示</span><span>···</span></div>
+                        <div class="studio-float-title">本周计划</div>
+                        <ul class="studio-list">
+                          <li class="is-done"><span>✓</span>写产品演示脚本</li>
+                          <li><span>○</span>录一段操作演示</li>
+                          <li><span>○</span>剪掉停顿，加字幕</li>
+                        </ul>
+                        <div class="studio-face"><svg viewBox="0 0 100 100"><use href="#mascot-face"></use></svg></div>
+                        <span class="studio-cursor">↖</span>
+                      </div>
+                    </div>
+                    <div class="studio-transport">
+                      <span>▶</span><span>00:06 / 00:12</span><span>−&nbsp;&nbsp;＋</span>
+                    </div>
+                    <div class="studio-timeline">
+                      <div class="timeline-ruler"><span>0:00</span><span>0:04</span><span>0:08</span><span>0:12</span></div>
+                      <div class="timeline-body">
+                        <div class="timeline-labels"><span>屏幕</span><span>缩放</span><span>字幕</span></div>
+                        <div class="timeline-tracks">
+                          <div class="track"><i style="--x:2%;--w:18%"></i><i style="--x:24%;--w:22%"></i><i style="--x:52%;--w:28%"></i><i style="--x:82%;--w:15%"></i></div>
+                          <div class="track"><i style="--x:16%;--w:32%"></i><i style="--x:60%;--w:18%"></i></div>
+                          <div class="track"><i style="--x:10%;--w:28%"></i><i style="--x:43%;--w:34%"></i></div>
+                          <span class="playhead"></span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-studio"></use></svg>
+                    <h3 id="product-studio-title">Whiteo Studio</h3>
+                  </div>
+                  <p>Mac 上的录屏与剪辑工具。自动缩放、字幕、人声增强，也能让 AI 帮你精剪视频。</p>
+                  <button class="text-link product-open" type="button" data-product="studio">了解 Whiteo Studio <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">01</span>
+              </article>
+
+              <article class="product-card" aria-labelledby="product-slide-title">
+                <div class="product-visual visual--slide" aria-hidden="true">
+                  <div class="mock slide-mock">
+                    <div class="slide-bar">
+                      <span class="slide-brand"><svg viewBox="0 0 48 48"><use href="#icon-slide"></use></svg>Whiteo Slide</span>
+                      <span class="slide-doc">Prism 04</span>
+                      <span class="slide-tabs"><span>设计稿</span><span class="is-active">幻灯片</span></span>
+                      <span class="slide-export">导出 PPTX</span>
+                    </div>
+                    <div class="slide-main">
+                      <div class="slide-canvas">
+                        <div class="slide-copy">
+                          <span class="slide-kicker">NEW DECK</span>
+                          <strong>Prism<br>04</strong>
+                          <span class="slide-sub">让想法有棱角。</span>
+                        </div>
+                        <svg class="prism-svg" viewBox="0 0 190 150">
+                          <defs>
+                            <linearGradient id="prismA" x1="0" y1="0" x2="1" y2="1">
+                              <stop offset="0" stop-color="#f8fbff"/>
+                              <stop offset=".48" stop-color="#93a8ff"/>
+                              <stop offset="1" stop-color="#2636b8"/>
+                            </linearGradient>
+                            <linearGradient id="prismB" x1="0" y1="0" x2="0" y2="1">
+                              <stop offset="0" stop-color="#3949c9"/>
+                              <stop offset="1" stop-color="#0b1030"/>
+                            </linearGradient>
+                          </defs>
+                          <ellipse cx="100" cy="126" rx="67" ry="9" fill="#fff" opacity=".12"/>
+                          <path d="M100 18 L168 124 L116 118 Z" fill="url(#prismA)"/>
+                          <path d="M100 18 L116 118 L48 124 Z" fill="url(#prismB)" opacity=".88"/>
+                          <path d="M100 18 L116 118 L168 124" fill="none" stroke="#dbe4ff" stroke-width="1.4"/>
+                          <circle cx="146" cy="110" r="18" fill="none" stroke="#a9b9ff" stroke-width="1.2" opacity=".75"/>
+                          <path d="M26 112 H175" stroke="#4f7bff" stroke-width="2" opacity=".8"/>
+                        </svg>
+                      </div>
+                      <div class="slide-thumbs">
+                        <span class="thumb thumb-a"><i>01</i></span>
+                        <span class="thumb thumb-b"><i>02</i></span>
+                        <span class="thumb thumb-c"><i>03</i></span>
+                        <span class="slide-count">01 / 03</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-slide"></use></svg>
+                    <h3 id="product-slide-title">Whiteo Slide</h3>
+                  </div>
+                  <p>做有设计感的演示和图文卡片，支持画布直接编辑与原生可编辑 PPTX 导出。</p>
+                  <button class="text-link product-open" type="button" data-product="slide">了解 Whiteo Slide <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">02</span>
+              </article>
+
+              <article class="product-card" aria-labelledby="product-ui-title">
+                <div class="product-visual visual--ui" aria-hidden="true">
+                  <div class="mock ui-mock">
+                    <div class="ui-bar">
+                      <span class="ui-brand"><svg viewBox="0 0 48 48"><use href="#icon-ui"></use></svg>Whiteo UI</span>
+                      <span>不同风格的真实作品</span>
+                    </div>
+                    <div class="ui-gallery">
+                      <div class="ui-tile ui-lime">
+                        <span class="ui-small">Concept 01</span>
+                        <strong>Room to<br>move.</strong>
+                        <span class="ui-foot">Landing · 2026</span>
+                        <i class="ui-orb"></i>
+                      </div>
+                      <div class="ui-tile ui-dark">
+                        <span class="ui-small">Still water</span>
+                        <div class="ui-wave"></div>
+                        <span class="ui-foot">Field notes</span>
+                      </div>
+                      <div class="ui-tile ui-light">
+                        <div class="ui-mini-bar"><i></i><i></i><i></i></div>
+                        <strong>Your<br>week.</strong>
+                        <div class="ui-mini-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        <span class="ui-foot">Quiet tools</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-ui"></use></svg>
+                    <h3 id="product-ui-title">Whiteo UI Skill</h3>
+                  </div>
+                  <p>给 Claude Code、Codex 等 AI 编程工具的界面设计 Skill，从方向、排版到细节打磨。</p>
+                  <button class="text-link product-open" type="button" data-product="ui">查看 Skill 与作品 <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">03</span>
+              </article>
+
+              <article class="product-card" aria-labelledby="product-book-title">
+                <div class="product-visual visual--book" aria-hidden="true">
+                  <div class="mock book-mock">
+                    <div class="book-scene">
+                      <div class="book book-1">
+                        <span>FIELD NOTES</span>
+                        <strong>Git &amp;<br>Friends</strong>
+                        <i></i>
+                        <b>✦</b>
+                      </div>
+                      <div class="book book-2">
+                        <span>ISSUE 02</span>
+                        <strong>Agent<br>进化史</strong>
+                        <i></i>
+                        <b>✦</b>
+                      </div>
+                      <div class="book book-3">
+                        <span>LONG GAME</span>
+                        <strong>复杂项目<br>长期开发</strong>
+                        <i></i>
+                        <b>✦</b>
+                      </div>
+                    </div>
+                    <div class="book-caption"><span>原创笔记 · 从原理到实战</span><span>01 — 03</span></div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-book"></use></svg>
+                    <h3 id="product-book-title">Whiteo Book</h3>
+                  </div>
+                  <p>我的 AI 实战资源站，收录模型实测、项目笔记和可以照着做的指南。</p>
+                  <button class="text-link product-open" type="button" data-product="book">打开资源站 <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">04</span>
+              </article>
+
+              <article class="product-card" aria-labelledby="product-atlas-title">
+                <div class="product-visual visual--atlas">
+                  <div class="mock atlas-mock" data-atlas role="group" aria-label="交互示例：悬停、弹性与毛玻璃">
+                    <div class="atlas-top">
+                      <span class="atlas-no">N°01</span>
+                      <strong class="atlas-title">悬停</strong>
+                      <span class="atlas-sub">Hover</span>
+                      <span class="atlas-chip">鼠标</span>
+                    </div>
+                    <div class="atlas-view">
+                      <div class="atlas-slide" data-slide="0">
+                        <p class="atlas-quote">“鼠标放上去时，按钮会亮起来。”</p>
+                        <div class="atlas-hover-row">
+                          <button class="demo-button demo-button--hover" type="button">悬停我</button>
+                          <span class="atlas-label">浮起 + 变色</span>
+                          <button class="demo-button demo-button--muted" type="button" disabled>对照组</button>
+                        </div>
+                        <span class="atlas-code">transform: translateY(-2px) · #ffdf85</span>
+                      </div>
+                      <div class="atlas-slide" data-slide="1" hidden>
+                        <p class="atlas-quote">“越过目标值，再轻轻回弹。”</p>
+                        <div class="spring-demo">
+                          <div class="spring-stage"><span class="spring-box">Pop!</span></div>
+                          <button class="demo-button demo-button--replay" type="button" data-spring>重播</button>
+                        </div>
+                        <span class="atlas-code">cubic-bezier(.34, 1.56, .64, 1)</span>
+                      </div>
+                      <div class="atlas-slide" data-slide="2" hidden>
+                        <p class="atlas-quote">“背景内容滑过时，变得模糊。”</p>
+                        <div class="blur-demo">
+                          <div class="blur-stage is-blurred" data-blur-stage>
+                            <div class="blur-bg"><i></i><i></i><i></i></div>
+                            <div class="blur-card"><span>山居民宿 · 云顶</span><small>backdrop-filter: blur(10px)</small></div>
+                          </div>
+                          <button class="blur-toggle" type="button" role="switch" aria-checked="true" data-blur-toggle>blur: <span>on</span></button>
+                        </div>
+                        <span class="atlas-code">backdrop-filter: blur(10px)</span>
+                      </div>
+                    </div>
+                    <div class="atlas-foot">
+                      <button class="atlas-nav" type="button" data-atlas-prev aria-label="上一个示例">‹</button>
+                      <button class="atlas-nav" type="button" data-atlas-next aria-label="下一个示例">›</button>
+                      <span class="atlas-dots" aria-hidden="true"><i class="is-active"></i><i></i><i></i></span>
+                      <span class="atlas-count">01 / 03</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-atlas"></use></svg>
+                    <h3 id="product-atlas-title">Vibe Atlas</h3>
+                  </div>
+                  <p>Vibe Coding 术语与组件图鉴，用可视化示例给新手讲懂网页开发。</p>
+                  <button class="text-link product-open" type="button" data-product="atlas">开始探索 <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">05</span>
+              </article>
+
+              <article class="product-card" aria-labelledby="product-selector-title">
+                <div class="product-visual visual--selector" aria-hidden="true">
+                  <div class="mock selector-mock">
+                    <div class="selector-page">
+                      <div class="wire-top"><span class="wire-logo"></span><span class="wire-pill"></span><span class="wire-pill"></span><span class="wire-pill"></span></div>
+                      <div class="wire-hero">
+                        <div class="wire-copy"><span class="wire-line wire-line--lg"></span><span class="wire-line"></span><span class="wire-line wire-line--sm"></span><span class="wire-button">Get started</span></div>
+                        <div class="wire-card"><span>Launch week</span><i></i><i></i><i></i></div>
+                      </div>
+                      <div class="wire-cards-row"><i></i><i></i><i></i></div>
+                      <span class="sel-box sel-box--1"><b>1</b></span>
+                      <span class="sel-box sel-box--2"><b>2</b></span>
+                      <svg class="wire-cursor" viewBox="0 0 24 24"><path d="M5 3 19 11l-6.5 1.7L10 20Z" fill="#1a1a1a" stroke="#fffdf7" stroke-width="1.5"/></svg>
+                    </div>
+                    <div class="selector-log">
+                      <div><b>1.</b> button <code>"Get started"</code> → 改成圆角</div>
+                      <div><b>2.</b> card <code>"Launch week"</code> → 换成浅黄底</div>
+                      <div class="selector-success"><span>✓</span> 已复制，粘贴给 AI</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-selector"></use></svg>
+                    <h3 id="product-selector-title">Selector</h3>
+                  </div>
+                  <p>可视化元素选择器：点选页面元素、标注意图、复制给 AI。</p>
+                  <button class="text-link product-open" type="button" data-product="selector">查看 Selector <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">06</span>
+              </article>
+
+              <article class="product-card" aria-labelledby="product-notch-title">
+                <div class="product-visual visual--notch" aria-hidden="true">
+                  <div class="mock notch-mock">
+                    <div class="mac-bar">
+                      <span class="apple">●</span><span>访达</span><span>文件</span><span>编辑</span><span>显示</span>
+                      <span class="mac-right">◒&nbsp; ◐&nbsp; 14:47</span>
+                    </div>
+                    <span class="mac-notch"></span>
+                    <div class="note-card">
+                      <div class="note-toolbar"><span>B</span><span>I</span><span>S</span><span>≡</span><span>↶</span></div>
+                      <div class="note-title">## 周末灵感</div>
+                      <p>做一个安静的小工具，<br>只在需要的时候出现。</p>
+                      <span class="note-caret"></span>
+                      <span class="note-sticker">✦</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-notch"></use></svg>
+                    <h3 id="product-notch-title">Notch Notes</h3>
+                  </div>
+                  <p>从 MacBook 刘海展开的 Markdown 便签，笔记就在你视线所在的地方。</p>
+                  <button class="text-link product-open" type="button" data-product="notch">下载 macOS 版 <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">07</span>
+              </article>
+
+              <article class="product-card" aria-labelledby="product-find-title">
+                <div class="product-visual visual--find" aria-hidden="true">
+                  <div class="mock find-mock">
+                    <div class="find-window">
+                      <div class="find-field">
+                        <span class="find-glass"></span>
+                        <span class="find-query">readme</span>
+                        <span class="find-keys"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>F</kbd></span>
+                      </div>
+                      <div class="find-tabs"><span>全部</span><span>文件夹</span><span>应用</span><span>文档</span><span>图片</span><span>代码</span></div>
+                      <div class="find-results">
+                        <div class="find-row"><span class="file-badge file-badge--md">M</span><span class="file-name">README.md</span><span class="file-path">~/Developer/whiteo</span><span class="file-time">今天 11:49</span></div>
+                        <div class="find-row"><span class="file-badge file-badge--md">M</span><span class="file-name">README.md</span><span class="file-path">~/Developer/notes</span><span class="file-time">昨天 16:12</span></div>
+                        <div class="find-row"><span class="file-badge file-badge--folder">▾</span><span class="file-name">readme-assets</span><span class="file-path">~/Developer/whiteo</span><span class="file-time">今天 09:31</span></div>
+                        <div class="find-row"><span class="file-badge file-badge--png">P</span><span class="file-name">readme-cover.png</span><span class="file-path">~/Desktop</span><span class="file-time">今天 15:51</span></div>
+                      </div>
+                      <div class="find-status"><span>实测 · 共 5,156 项 · 0.2 ms</span><span>↩ 打开</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-find"></use></svg>
+                    <h3 id="product-find-title">Whiteo Find</h3>
+                  </div>
+                  <p>按 ⇧⌘F 在屏幕正中唤出搜索框，不到 10 毫秒找到 Mac 上的任何文件。</p>
+                  <button class="text-link product-open" type="button" data-product="find">下载 macOS 版 <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">08</span>
+              </article>
+
+              <article class="product-card" aria-labelledby="product-git-title">
+                <div class="product-visual visual--git" aria-hidden="true">
+                  <div class="mock git-mock">
+                    <div class="git-bar"><span class="git-brand">Whiteo Git</span><span class="git-branch">⑂ main</span><span>···</span></div>
+                    <div class="git-body">
+                      <div class="git-side">
+                        <span class="git-side-title">提交历史</span>
+                        <div class="commit is-active"><i></i><div><strong>创建基础页面</strong><small>0f3b6c2</small></div></div>
+                        <div class="commit"><i></i><div><strong>增加任务列表</strong><small>2e671ab</small></div></div>
+                        <div class="commit"><i></i><div><strong>调整首页主题</strong><small>4c9f208</small></div></div>
+                        <div class="commit"><i></i><div><strong>完善任务筛选</strong><small>7bd2e40</small></div></div>
+                        <div class="commit"><i></i><div><strong>合并任务筛选</strong><small>a83c91f</small></div></div>
+                      </div>
+                      <div class="git-diff">
+                        <div class="git-files"><span>src/tasks.ts <b>M</b></span><span>src/app.ts <b>M</b></span></div>
+                        <div class="git-code">
+                          <div><i>1</i><span>import { tasks } from "./tasks";</span></div>
+                          <div><i>2</i><span>import { render } from "./app";</span></div>
+                          <div class="is-new"><i>3</i><span>const visible = filterTasks(tasks);</span></div>
+                          <div class="is-new"><i>4</i><span>render(visible);</span></div>
+                          <div><i>5</i><span>export { filterTasks };</span></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="product-copy">
+                  <div class="product-heading">
+                    <svg class="product-icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#icon-git"></use></svg>
+                    <h3 id="product-git-title">Whiteo Git</h3>
+                  </div>
+                  <p>只读的 Git 可视化桌面工具：打开项目，就能看清分支、提交历史和 AI 改动的每一个文件。</p>
+                  <button class="text-link product-open" type="button" data-product="git">下载桌面版 <span aria-hidden="true">→</span></button>
+                </div>
+                <span class="product-index" aria-hidden="true">09</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="tab-panel" id="panel-skills" role="tabpanel" aria-labelledby="tab-skills" tabindex="0" hidden>
+            <h2 class="sr-only">Skills</h2>
+            <div class="panel-intro">
+              <span class="panel-kicker">OPEN SOURCE / 自用与开源</span>
+              <span class="panel-note">把重复的事，做成顺手的工具。</span>
+            </div>
+
+            <div class="skill-group">
+              <div class="group-head"><span class="group-label">工具 · TOOLKIT</span><span class="group-rule"></span><span class="group-count">04</span></div>
+              <div class="skill-grid">
+                <a class="skill-card" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+                  <div class="skill-info">
+                    <div class="skill-title-row">
+                      <h3>Whiteo UI</h3>
+                      <span class="skill-tag skill-tag--paid">99 元买断</span>
+                      <span class="skill-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <p>帮你做出有高级感的界面</p>
+                  </div>
+                  <div class="skill-art" aria-hidden="true">
+                    <svg viewBox="0 0 260 140">
+                      <g fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#mascot-face" x="8" y="34" width="84" height="84" color="#1a1a1a"/>
+                        <rect x="108" y="16" width="130" height="104" rx="9" fill="#fffdf7"/>
+                        <path d="M108 38h130"/>
+                        <circle cx="119" cy="27" r="2" fill="#1a1a1a" stroke="none"/>
+                        <circle cx="128" cy="27" r="2" fill="#1a1a1a" stroke="none"/>
+                        <circle cx="137" cy="27" r="2" fill="#1a1a1a" stroke="none"/>
+                        <rect x="119" y="48" width="48" height="34" rx="4" fill="#ffdf85"/>
+                        <rect x="175" y="48" width="24" height="15" rx="3" fill="#1a1a1a"/>
+                        <rect x="203" y="48" width="23" height="15" rx="3"/>
+                        <path d="M119 95h54M119 105h33"/>
+                        <use href="#spark" x="185" y="73" width="27" height="27" color="#e6b743"/>
+                      </g>
+                    </svg>
+                  </div>
+                </a>
+
+                <a class="skill-card" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+                  <div class="skill-info">
+                    <div class="skill-title-row">
+                      <h3>Whiteo Title</h3>
+                      <span class="skill-stars">★ 131</span>
+                      <span class="skill-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <p>自动整理话题名 · 插件</p>
+                  </div>
+                  <div class="skill-art" aria-hidden="true">
+                    <svg viewBox="0 0 260 140">
+                      <g fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#mascot-face" x="8" y="34" width="84" height="84" color="#1a1a1a"/>
+                        <rect x="109" y="18" width="128" height="30" rx="8" fill="#fffdf7"/>
+                        <rect x="118" y="29" width="9" height="9" rx="2" fill="#ffdf85"/>
+                        <path d="M134 29h50M134 38h29"/>
+                        <rect x="118" y="57" width="119" height="32" rx="8" fill="#ffdf85"/>
+                        <text x="129" y="78" font-family="Helvetica Neue, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a" stroke="none">本周计划</text>
+                        <circle cx="218" cy="73" r="6" fill="#fffdf7"/>
+                        <rect x="118" y="99" width="86" height="17" rx="8" fill="#fffdf7"/>
+                        <path d="M131 108h58"/>
+                        <use href="#spark" x="198" y="98" width="25" height="25" color="#e6b743"/>
+                      </g>
+                    </svg>
+                  </div>
+                </a>
+
+                <a class="skill-card" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+                  <div class="skill-info">
+                    <div class="skill-title-row">
+                      <h3>Whiteo Cover</h3>
+                      <span class="skill-stars">★ 355</span>
+                      <span class="skill-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <p>做封面</p>
+                  </div>
+                  <div class="skill-art" aria-hidden="true">
+                    <svg viewBox="0 0 260 140">
+                      <g fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#mascot-face" x="6" y="35" width="82" height="82" color="#1a1a1a"/>
+                        <g transform="rotate(4 163 70)">
+                          <rect x="112" y="16" width="88" height="110" rx="4" fill="#1a1a1a"/>
+                          <rect x="121" y="25" width="70" height="61" rx="2" fill="#ffdf85"/>
+                          <text x="128" y="38" font-family="Helvetica Neue, Arial, sans-serif" font-size="7" letter-spacing="1" fill="#1a1a1a" stroke="none">COVER STORY</text>
+                          <text x="128" y="67" font-family="Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="700" fill="#1a1a1a" stroke="none">01</text>
+                          <circle cx="171" cy="65" r="19" fill="#fffdf7"/>
+                          <path d="M171 57v16M163 65h16" stroke-width="2.4"/>
+                          <text x="121" y="106" font-family="Helvetica Neue, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#fffdf7" stroke="none">WEEKEND</text>
+                          <path d="M121 114h48" stroke="#fffdf7" opacity=".5"/>
+                        </g>
+                        <use href="#spark" x="205" y="16" width="27" height="27" color="#e6b743"/>
+                      </g>
+                    </svg>
+                  </div>
+                </a>
+
+                <a class="skill-card" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+                  <div class="skill-info">
+                    <div class="skill-title-row">
+                      <h3>Whiteo Icon</h3>
+                      <span class="skill-stars">★ 365</span>
+                      <span class="skill-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <p>画图标</p>
+                  </div>
+                  <div class="skill-art" aria-hidden="true">
+                    <svg viewBox="0 0 260 140">
+                      <g fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#mascot-face" x="9" y="38" width="80" height="80" color="#1a1a1a"/>
+                        <g transform="rotate(-5 176 70)">
+                          <rect x="121" y="18" width="54" height="48" rx="11" fill="#ffdf85"/>
+                          <use href="#spark" x="137" y="30" width="23" height="23" color="#1a1a1a"/>
+                          <rect x="183" y="18" width="54" height="48" rx="11" fill="#fffdf7"/>
+                          <circle cx="210" cy="42" r="13"/>
+                          <rect x="121" y="74" width="54" height="48" rx="11" fill="#1a1a1a"/>
+                          <path d="M136 108 148 86l12 22Z" fill="#fffdf7" stroke="#fffdf7"/>
+                          <rect x="183" y="74" width="54" height="48" rx="11" fill="#fffdf7"/>
+                          <rect x="196" y="87" width="28" height="22" rx="5"/>
+                          <path d="M203 94h14M203 100h9"/>
+                        </g>
+                        <use href="#spark" x="88" y="30" width="17" height="17" color="#e6b743"/>
+                      </g>
+                    </svg>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <div class="group-head"><span class="group-label">创作 · CREATE</span><span class="group-rule"></span><span class="group-count">04</span></div>
+              <div class="skill-grid">
+                <a class="skill-card" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+                  <div class="skill-info">
+                    <div class="skill-title-row">
+                      <h3>Whiteo Subtitle</h3>
+                      <span class="skill-stars">★ 139</span>
+                      <span class="skill-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <p>准确字幕 + 章节进度条</p>
+                  </div>
+                  <div class="skill-art" aria-hidden="true">
+                    <svg viewBox="0 0 260 140">
+                      <g fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="18" y="34" width="224" height="76" rx="10" fill="#1a1a1a"/>
+                        <path d="M18 46h224M18 98h224" stroke="#777" stroke-width="1"/>
+                        <g fill="#fffdf7" stroke="none">
+                          <rect x="26" y="38" width="9" height="4" rx="1"/><rect x="43" y="38" width="9" height="4" rx="1"/><rect x="60" y="38" width="9" height="4" rx="1"/><rect x="77" y="38" width="9" height="4" rx="1"/><rect x="94" y="38" width="9" height="4" rx="1"/><rect x="111" y="38" width="9" height="4" rx="1"/><rect x="128" y="38" width="9" height="4" rx="1"/><rect x="145" y="38" width="9" height="4" rx="1"/><rect x="162" y="38" width="9" height="4" rx="1"/><rect x="179" y="38" width="9" height="4" rx="1"/><rect x="196" y="38" width="9" height="4" rx="1"/><rect x="213" y="38" width="9" height="4" rx="1"/>
+                          <rect x="26" y="102" width="9" height="4" rx="1"/><rect x="43" y="102" width="9" height="4" rx="1"/><rect x="60" y="102" width="9" height="4" rx="1"/><rect x="77" y="102" width="9" height="4" rx="1"/><rect x="94" y="102" width="9" height="4" rx="1"/><rect x="111" y="102" width="9" height="4" rx="1"/><rect x="128" y="102" width="9" height="4" rx="1"/><rect x="145" y="102" width="9" height="4" rx="1"/><rect x="162" y="102" width="9" height="4" rx="1"/><rect x="179" y="102" width="9" height="4" rx="1"/><rect x="196" y="102" width="9" height="4" rx="1"/><rect x="213" y="102" width="9" height="4" rx="1"/>
+                        </g>
+                        <rect x="49" y="54" width="162" height="37" rx="6" fill="#333"/>
+                        <text x="130" y="79" text-anchor="middle" font-family="Helvetica Neue, PingFang SC, sans-serif" font-size="14" font-weight="600" fill="#fffdf7" stroke="none">把想法，讲清楚。</text>
+                        <rect x="90" y="99" width="80" height="4" rx="2" fill="#ffdf85"/>
+                        <circle cx="170" cy="101" r="5" fill="#ffdf85"/>
+                      </g>
+                    </svg>
+                  </div>
+                </a>
+
+                <a class="skill-card" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+                  <div class="skill-info">
+                    <div class="skill-title-row">
+                      <h3>Whiteo Publish</h3>
+                      <span class="skill-stars">★ 84</span>
+                      <span class="skill-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <p>从封面到发布</p>
+                  </div>
+                  <div class="skill-art" aria-hidden="true">
+                    <svg viewBox="0 0 260 140">
+                      <g fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#mascot-face" x="8" y="38" width="80" height="80" color="#1a1a1a"/>
+                        <rect x="101" y="22" width="139" height="96" rx="9" fill="#fffdf7"/>
+                        <rect x="112" y="32" width="117" height="53" rx="5" fill="#1a1a1a"/>
+                        <circle cx="170" cy="58" r="17" fill="#ffdf85"/>
+                        <path d="M165 49 180 58 165 67Z" fill="#1a1a1a" stroke="none"/>
+                        <path d="M112 96h58" stroke-width="3"/>
+                        <path d="M112 106h34" opacity=".5"/>
+                        <rect x="183" y="93" width="46" height="17" rx="8.5" fill="#ffdf85"/>
+                        <text x="193" y="105" font-family="Helvetica Neue, Arial, sans-serif" font-size="8" font-weight="700" fill="#1a1a1a" stroke="none">PUBLISH</text>
+                        <path d="M222 45 243 33l-4 24-10-3Z" fill="#fffdf7"/>
+                      </g>
+                    </svg>
+                  </div>
+                </a>
+
+                <a class="skill-card" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+                  <div class="skill-info">
+                    <div class="skill-title-row">
+                      <h3>Git Ship</h3>
+                      <span class="skill-stars">★ 24</span>
+                      <span class="skill-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <p>检查、提交与合并</p>
+                  </div>
+                  <div class="skill-art" aria-hidden="true">
+                    <svg viewBox="0 0 260 140">
+                      <g fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <use href="#mascot-face" x="9" y="38" width="80" height="80" color="#1a1a1a"/>
+                        <path d="M133 20v94" stroke-width="3"/>
+                        <path d="M133 48c26 0 26 34 52 34" stroke-width="3"/>
+                        <path d="M133 82c26 0 26-34 52-34" stroke-width="3"/>
+                        <circle cx="133" cy="20" r="8" fill="#fffdf7"/>
+                        <circle cx="133" cy="62" r="8" fill="#ffdf85"/>
+                        <circle cx="133" cy="114" r="8" fill="#fffdf7"/>
+                        <circle cx="185" cy="48" r="8" fill="#fffdf7"/>
+                        <circle cx="185" cy="82" r="8" fill="#1a1a1a"/>
+                        <rect x="196" y="18" width="48" height="19" rx="9.5" fill="#fffdf7"/>
+                        <text x="205" y="31" font-family="Helvetica Neue, Arial, sans-serif" font-size="8" font-weight="700" fill="#1a1a1a" stroke="none">main</text>
+                        <use href="#spark" x="205" y="67" width="20" height="20" color="#e6b743"/>
+                      </g>
+                    </svg>
+                  </div>
+                </a>
+
+                <a class="skill-card" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+                  <div class="skill-info">
+                    <div class="skill-title-row">
+                      <h3>Team Mode</h3>
+                      <span class="skill-stars">★ 241</span>
+                      <span class="skill-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <p>多 Agent 协作</p>
+                  </div>
+                  <div class="skill-art" aria-hidden="true">
+                    <svg viewBox="0 0 260 140">
+                      <g fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M58 58 130 78M202 58 130 78M78 108 130 78M182 108 130 78" stroke-dasharray="4 5"/>
+                        <use href="#mascot-face" x="22" y="12" width="68" height="68" color="#1a1a1a"/>
+                        <use href="#mascot-face" x="168" y="12" width="68" height="68" color="#1a1a1a"/>
+                        <use href="#mascot-face" x="43" y="74" width="60" height="60" color="#1a1a1a"/>
+                        <use href="#mascot-face" x="156" y="74" width="60" height="60" color="#1a1a1a"/>
+                        <circle cx="130" cy="78" r="22" fill="#ffdf85"/>
+                        <use href="#spark" x="120" y="68" width="20" height="20" color="#1a1a1a"/>
+                      </g>
+                    </svg>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <a class="panel-more" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+              <span>全部仓库</span><span class="mono">github.com/whiteo</span><span aria-hidden="true">→</span>
+            </a>
+          </section>
+
+          <section class="tab-panel" id="panel-writing" role="tabpanel" aria-labelledby="tab-writing" tabindex="0" hidden>
+            <h2 class="sr-only">文章</h2>
+            <div class="panel-intro">
+              <span class="panel-kicker">WRITING / 长一点的想法</span>
+              <span class="panel-note">把过程写下来，慢一点也没关系。</span>
+            </div>
+
+            <div class="article-grid">
+              <article class="article-card">
+                <button class="article-cover cover-web" type="button" data-article="0" aria-label="阅读文章：把个人主页做成一件作品">
+                  <span class="cover-kicker">PERSONAL SITE · 2026</span>
+                  <span class="cover-web-title">www<span>.</span></span>
+                  <span class="cover-web-note">a small place<br>on the internet.</span>
+                  <span class="cover-web-window" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="cover-web-mark" aria-hidden="true">✦</span>
+                </button>
+                <div class="article-body">
+                  <div class="article-meta"><time datetime="2026-12-18">2026.12.18</time><span>设计 / 思考</span></div>
+                  <h3>把个人主页做成一件作品</h3>
+                  <p>个人网站不只是简历的另一种排版方式。它更像一个可以走进去的房间，告诉别人你是谁、在意什么，以及你最近在做什么。</p>
+                  <button class="text-link article-open" type="button" data-article="0">阅读全文 <span aria-hidden="true">→</span></button>
+                </div>
+              </article>
+
+              <article class="article-card">
+                <button class="article-cover cover-ai" type="button" data-article="1" aria-label="阅读文章：和 AI 一起写代码的第 300 天">
+                  <span class="cover-kicker cover-kicker--light">300 DAYS / BUILDING</span>
+                  <span class="cover-ai-year">300</span>
+                  <span class="cover-ai-label">days with AI</span>
+                  <div class="cover-terminal" aria-hidden="true">
+                    <span><i>$</i> idea → prototype</span>
+                    <span><i>$</i> prototype → product</span>
+                    <span><i>$</i> keep the good parts</span>
+                    <span class="is-cursor">▌</span>
+                  </div>
+                  <span class="cover-ai-star" aria-hidden="true">✦</span>
+                </button>
+                <div class="article-body">
+                  <div class="article-meta"><time datetime="2026-11-02">2026.11.02</time><span>AI / 实践</span></div>
+                  <h3>和 AI 一起写代码的第 300 天</h3>
+                  <p>它不会替我做决定，但会极大缩短验证决定的时间。关于工作流、边界，以及那些被 AI 放大的小习惯。</p>
+                  <button class="text-link article-open" type="button" data-article="1">阅读全文 <span aria-hidden="true">→</span></button>
+                </div>
+              </article>
+
+              <article class="article-card">
+                <button class="article-cover cover-tools" type="button" data-article="2" aria-label="阅读文章：我为什么还在做小工具">
+                  <span class="cover-kicker">SMALL TOOLS</span>
+                  <span class="cover-tools-title">Small tools,<br>big joy.</span>
+                  <div class="cover-tools-row" aria-hidden="true">
+                    <span>⌘</span><span>✎</span><span>◫</span><span>✦</span>
+                  </div>
+                  <span class="cover-tools-cursor" aria-hidden="true">↖</span>
+                </button>
+                <div class="article-body">
+                  <div class="article-meta"><time datetime="2026-10-21">2026.10.21</time><span>产品 / 随笔</span></div>
+                  <h3>我为什么还在做小工具</h3>
+                  <p>大工具解决大问题，小工具解决今天的问题。每次只做好一个动作，反而更容易做出自己愿意每天打开的东西。</p>
+                  <button class="text-link article-open" type="button" data-article="2">阅读全文 <span aria-hidden="true">→</span></button>
+                </div>
+              </article>
+
+              <article class="article-card">
+                <button class="article-cover cover-notes" type="button" data-article="3" aria-label="阅读文章：从一句需求到一套界面">
+                  <span class="cover-kicker">DESIGN NOTES</span>
+                  <span class="cover-type" aria-hidden="true">Aa</span>
+                  <span class="cover-notes-title">One sentence,<br>a whole interface.</span>
+                  <span class="cover-notes-line" aria-hidden="true"></span>
+                  <span class="cover-notes-dot" aria-hidden="true"></span>
+                </button>
+                <div class="article-body">
+                  <div class="article-meta"><time datetime="2026-09-06">2026.09.06</time><span>设计 / 方法</span></div>
+                  <h3>从一句需求到一套界面</h3>
+                  <p>把界面当成一句话的翻译：先确定语气，再安排信息，最后才是颜色、圆角与动效。</p>
+                  <button class="text-link article-open" type="button" data-article="3">阅读全文 <span aria-hidden="true">→</span></button>
+                </div>
+              </article>
+            </div>
+
+            <a class="panel-more" href="https://x.com/whiteo" target="_blank" rel="noreferrer">
+              <span>更多草稿与想法</span><span class="mono">在 X 上持续更新</span><span aria-hidden="true">↗</span>
+            </a>
+          </section>
+
+          <section class="tab-panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0" hidden>
+            <h2 class="sr-only">关于我</h2>
+            <div class="panel-intro">
+              <span class="panel-kicker">ABOUT / 关于我</span>
+              <span class="panel-note">在设计与代码之间来回横跳。</span>
+            </div>
+
+            <div class="about-hero">
+              <div class="about-copy">
+                <p class="about-eyebrow">WHITEO / 白鸥</p>
+                <h2 class="about-lead">你好，我是 Whiteo。一名独立设计师与开发者，喜欢做安静、顺手，也经得起细看的东西。</h2>
+                <p>我做一套自己的小工具：从录制、演示到发布，把创作过程中那些琐碎但重要的环节做得更顺。它们大多开源，也欢迎你拿去改用。</p>
+                <p>不做东西的时候，我在研究字体、散步，或者和猫待在一起。</p>
+                <div class="tag-row" aria-label="关键词">
+                  <span>DESIGN</span><span>FRONTEND</span><span>AI TOOLS</span><span>OPEN SOURCE</span><span>INDIE</span>
+                </div>
+              </div>
+              <figure class="about-portrait">
+                <div class="portrait-frame">
+                  <span class="portrait-sticker">HELLO!</span>
+                  <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#mascot-face"></use></svg>
+                  <span class="portrait-caption">WHITEO®</span>
+                  <span class="portrait-star" aria-hidden="true">✦</span>
+                </div>
+                <figcaption>Make things. Stay curious.</figcaption>
+              </figure>
+            </div>
+
+            <div class="about-rule"></div>
+
+            <div class="section-row"><span>经历 / EXPERIENCE</span><span>从界面到代码</span></div>
+            <div class="exp-list">
+              <article class="exp-card">
+                <div class="exp-copy">
+                  <span class="exp-when">现在 / NOW</span>
+                  <h3>独立创作</h3>
+                  <p>设计并开发 Whiteo 系列小工具。写代码，也写下过程中的判断与犹豫。</p>
+                  <div class="exp-tags"><span>DESIGN</span><span>CODE</span><span>WRITE</span></div>
+                </div>
+                <div class="exp-art" aria-hidden="true">
+                  <svg viewBox="0 0 240 150">
+                    <g fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="26" y="20" width="172" height="108" rx="12" fill="#fffdf7"/>
+                      <path d="M26 41h172"/>
+                      <circle cx="39" cy="31" r="3" fill="#1a1a1a" stroke="none"/>
+                      <circle cx="50" cy="31" r="3" fill="#ffdf85" stroke="none"/>
+                      <circle cx="61" cy="31" r="3" fill="#1a1a1a" stroke="none"/>
+                      <rect x="45" y="54" width="76" height="54" rx="7" fill="#ffdf85"/>
+                      <path d="M58 73h34M58 82h50M58 91h23"/>
+                      <use href="#mascot-face" x="123" y="47" width="70" height="70" color="#1a1a1a"/>
+                      <use href="#spark" x="194" y="102" width="24" height="24" color="#e6b743"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="exp-num" aria-hidden="true">01</span>
+              </article>
+
+              <article class="exp-card">
+                <div class="exp-copy">
+                  <span class="exp-when">之前 / BEFORE</span>
+                  <h3>产品设计</h3>
+                  <p>和小团队一起把模糊的想法变成可以点击的原型，再一点点做成真正的产品。</p>
+                  <div class="exp-tags"><span>PRODUCT</span><span>UI</span><span>PROTOTYPE</span></div>
+                </div>
+                <div class="exp-art" aria-hidden="true">
+                  <svg viewBox="0 0 240 150">
+                    <g fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <g transform="rotate(-7 110 74)">
+                        <rect x="28" y="24" width="150" height="100" rx="10" fill="#fffdf7"/>
+                        <path d="M48 46h58M48 56h88M48 66h44"/>
+                        <rect x="48" y="80" width="46" height="24" rx="6" fill="#ffdf85"/>
+                      </g>
+                      <rect x="104" y="26" width="106" height="100" rx="10" fill="#fffdf7"/>
+                      <path d="M104 47h106"/>
+                      <rect x="118" y="57" width="49" height="30" rx="5" fill="#ffdf85"/>
+                      <path d="M178 62h18M178 70h12M118 98h50M118 107h31"/>
+                      <path d="m188 96 10 22 5-8 9-1Z" fill="#1a1a1a" stroke="#fffdf7" stroke-width="1.5"/>
+                      <circle cx="149" cy="72" r="24" stroke="#fffdf7" stroke-width="4" opacity=".7"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="exp-num" aria-hidden="true">02</span>
+              </article>
+
+              <article class="exp-card">
+                <div class="exp-copy">
+                  <span class="exp-when">更早 / EARLIER</span>
+                  <h3>前端开发</h3>
+                  <p>从组件和动画开始，学会如何让设计在真实的浏览器里成立。</p>
+                  <div class="exp-tags"><span>WEB</span><span>MOTION</span><span>CRAFT</span></div>
+                </div>
+                <div class="exp-art" aria-hidden="true">
+                  <svg viewBox="0 0 240 150">
+                    <g fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="28" y="18" width="184" height="114" rx="12" fill="#1a1a1a"/>
+                      <path d="M48 44 68 62 48 80M84 43l20 18-20 18" stroke="#ffdf85"/>
+                      <path d="M76 92h88" stroke="#fffdf7" opacity=".45"/>
+                      <rect x="130" y="38" width="62" height="44" rx="7" fill="#fffdf7"/>
+                      <path d="M142 50h27M142 58h38M142 66h22" stroke-width="2"/>
+                      <use href="#spark" x="186" y="82" width="22" height="22" color="#ffdf85"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="exp-num" aria-hidden="true">03</span>
+              </article>
+            </div>
+
+            <div class="section-row section-row--space"><span>工作方式 / HOW I WORK</span><span>慢一点，稳一点</span></div>
+            <div class="principle-grid">
+              <div class="principle-card">
+                <span class="principle-no">01</span>
+                <h3>少一点，但更好</h3>
+                <p>与其堆功能，不如把一个动作打磨到不用解释。</p>
+              </div>
+              <div class="principle-card">
+                <span class="principle-no">02</span>
+                <h3>先做给自己用</h3>
+                <p>从真实的麻烦出发，做出来的东西才不会悬空。</p>
+              </div>
+              <div class="principle-card">
+                <span class="principle-no">03</span>
+                <h3>把过程写下来</h3>
+                <p>代码会忘，判断不会。记录为什么，比记录做了什么更重要。</p>
+              </div>
+            </div>
+
+            <div class="now-strip">
+              <span class="now-label">NOW / 此刻</span>
+              <ul>
+                <li><b>在做</b>让工具更安静</li>
+                <li><b>在学</b>把故事讲得更好</li>
+                <li><b>在找</b>值得一起做的事</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="tab-panel" id="panel-collaborate" role="tabpanel" aria-labelledby="tab-collaborate" tabindex="0" hidden>
+            <h2 class="sr-only">交流</h2>
+            <div class="panel-intro">
+              <span class="panel-kicker">COLLABORATE / 交流</span>
+              <span class="panel-note">专业 · 成长 · 分享</span>
+            </div>
+
+            <div class="consult-grid">
+              <a class="consult-card" href="mailto:hello@whiteo.studio?subject=%E9%A1%B9%E7%9B%AE%E5%90%88%E4%BD%9C">
+                <div class="consult-copy">
+                  <span class="consult-no">01 / PROJECT</span>
+                  <h3>项目合作</h3>
+                  <p>一起做一个网站、一个小工具，或一次有想法的上线。</p>
+                  <span class="consult-meta">品牌官网 · 产品界面 · 创意开发</span>
+                  <span class="consult-status">开放中</span>
+                </div>
+                <div class="consult-art art-project" aria-hidden="true">
+                  <svg viewBox="0 0 240 160">
+                    <g fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="30" y="22" width="182" height="114" rx="12" fill="#fffdf7"/>
+                      <path d="M30 48h182"/>
+                      <circle cx="44" cy="35" r="3" fill="#1a1a1a" stroke="none"/>
+                      <circle cx="55" cy="35" r="3" fill="#ffdf85" stroke="none"/>
+                      <circle cx="66" cy="35" r="3" fill="#1a1a1a" stroke="none"/>
+                      <rect x="48" y="63" width="90" height="52" rx="7" fill="#ffdf85"/>
+                      <path d="M62 79h47M62 89h58M62 99h30"/>
+                      <circle cx="173" cy="88" r="25" fill="#fffdf7" stroke-width="2"/>
+                      <use href="#mascot-face" x="148" y="63" width="50" height="50" color="#1a1a1a"/>
+                      <use href="#spark" x="202" y="17" width="23" height="23" color="#e6b743"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="consult-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a class="consult-card" href="mailto:hello@whiteo.studio?subject=%E8%AE%BE%E8%AE%A1%E5%92%A8%E8%AF%A2">
+                <div class="consult-copy">
+                  <span class="consult-no">02 / CONSULTING</span>
+                  <h3>设计咨询</h3>
+                  <p>聊界面、聊产品，也聊怎么把作品集讲清楚。一对一，不绕弯。</p>
+                  <span class="consult-meta">界面走查 · 作品集 · 职业聊聊天</span>
+                  <span class="consult-status">长期开放</span>
+                </div>
+                <div class="consult-art art-consult" aria-hidden="true">
+                  <svg viewBox="0 0 240 160">
+                    <g fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M34 34h106a12 12 0 0 1 12 12v42a12 12 0 0 1-12 12H78L54 124l3-24H34a12 12 0 0 1-12-12V46a12 12 0 0 1 12-12Z" fill="#fffdf7"/>
+                      <path d="M46 58h62M46 69h48M46 80h26"/>
+                      <path d="M137 65h57a11 11 0 0 1 11 11v30a11 11 0 0 1-11 11h-10l-18 17 2-17h-31a11 11 0 0 1-11-11V76a11 11 0 0 1 11-11Z" fill="#ffdf85"/>
+                      <path d="M148 86h28M148 96h18"/>
+                      <path d="M86 130c8 4 20 6 31 5" stroke-dasharray="4 5"/>
+                      <use href="#spark" x="197" y="40" width="24" height="24" color="#e6b743"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="consult-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a class="consult-card" href="mailto:hello@whiteo.studio?subject=%E5%BC%80%E6%BA%90%E5%85%B1%E5%88%9B">
+                <div class="consult-copy">
+                  <span class="consult-no">03 / OPEN SOURCE</span>
+                  <h3>开源共创</h3>
+                  <p>发现了一个 bug，或者想把某个工具变得更好？欢迎一起维护。</p>
+                  <span class="consult-meta">Issue · Pull Request · 新想法</span>
+                  <span class="consult-status">欢迎 PR</span>
+                </div>
+                <div class="consult-art art-open" aria-hidden="true">
+                  <svg viewBox="0 0 240 160">
+                    <g fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M68 26v108" stroke-width="3"/>
+                      <path d="M68 56c34 0 34 48 68 48" stroke-width="3"/>
+                      <path d="M68 104c34 0 34-48 68-48" stroke-width="3"/>
+                      <circle cx="68" cy="26" r="9" fill="#fffdf7"/>
+                      <circle cx="68" cy="68" r="9" fill="#ffdf85"/>
+                      <circle cx="68" cy="134" r="9" fill="#fffdf7"/>
+                      <circle cx="136" cy="56" r="9" fill="#fffdf7"/>
+                      <circle cx="136" cy="104" r="9" fill="#1a1a1a"/>
+                      <rect x="142" y="34" width="80" height="24" rx="12" fill="#fffdf7"/>
+                      <text x="151" y="50" font-family="Helvetica Neue, Arial, sans-serif" font-size="7.2" font-weight="700" letter-spacing=".2" fill="#1a1a1a" stroke="none">PULL REQUEST</text>
+                      <rect x="130" y="88" width="82" height="30" rx="8" fill="#ffdf85"/>
+                      <path d="M142 98h38M142 107h24"/>
+                      <use href="#spark" x="194" y="6" width="24" height="24" color="#e6b743"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="consult-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a class="consult-card" href="mailto:hello@whiteo.studio?subject=%E4%BD%A0%E5%A5%BD">
+                <div class="consult-copy">
+                  <span class="consult-no">04 / SAY HELLO</span>
+                  <h3>随便聊聊</h3>
+                  <p>一个想法、一本书、一只猫，或者只是想说声你好，都欢迎。</p>
+                  <span class="consult-meta">不需要理由</span>
+                  <span class="consult-status">随时</span>
+                </div>
+                <div class="consult-art art-hello" aria-hidden="true">
+                  <svg viewBox="0 0 240 160">
+                    <g fill="none" stroke="#1a1a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M70 72h74v48a13 13 0 0 1-13 13H83a13 13 0 0 1-13-13Z" fill="#ffdf85"/>
+                      <path d="M144 83h14a18 18 0 0 1 0 36h-14"/>
+                      <path d="M70 96h74" />
+                      <path d="M54 143c36 8 76 8 112 0" opacity=".4"/>
+                      <path d="M91 58c-8-14 8-18 0-32M112 56c8-14-8-18 0-32M131 58c-8-14 8-18 0-32"/>
+                      <use href="#spark" x="170" y="45" width="25" height="25" color="#e6b743"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="consult-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="consult-foot">
+              <div>
+                <span class="panel-kicker">START A CONVERSATION</span>
+                <p>带上你的想法、链接，或者只是一句问题都可以。</p>
+              </div>
+              <a class="button button--dark" href="mailto:hello@whiteo.studio">写封邮件 <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-head">
+          <span class="contact-rule" aria-hidden="true"></span>
+          <h2 class="contact-label" id="contact-title">联系 / ELSEWHERE</h2>
+        </div>
+        <span class="contact-ghost" aria-hidden="true">02</span>
+        <div class="contact-list">
+          <a class="contact-row" href="https://github.com/whiteo" target="_blank" rel="noreferrer">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg></span>
+            <span class="contact-index">01</span>
+            <span class="contact-name">GitHub</span>
+            <span class="contact-handle">@whiteo</span>
+            <span class="contact-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="contact-row" href="https://x.com/whiteo" target="_blank" rel="noreferrer">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-x"></use></svg></span>
+            <span class="contact-index">02</span>
+            <span class="contact-name">X</span>
+            <span class="contact-handle">@whiteo</span>
+            <span class="contact-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="contact-row" href="mailto:hello@whiteo.studio">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-mail"></use></svg></span>
+            <span class="contact-index">03</span>
+            <span class="contact-name">Email</span>
+            <span class="contact-handle">hello@whiteo.studio</span>
+            <span class="contact-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="contact-row" href="feed.xml">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-rss"></use></svg></span>
+            <span class="contact-index">04</span>
+            <span class="contact-name">RSS</span>
+            <span class="contact-handle">订阅更新</span>
+            <span class="contact-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <span class="contact-watermark" aria-hidden="true">W</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span data-year>2026</span> Whiteo®</span>
+      <span class="footer-note">Designed &amp; built with care.</span>
+      <a class="back-top" href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="detail-dialog" id="detailDialog" aria-labelledby="detailTitle">
+    <article class="detail-card">
+      <button class="detail-close" type="button" aria-label="关闭">×</button>
+      <div class="detail-meta" id="detailMeta"></div>
+      <h2 id="detailTitle"></h2>
+      <div class="detail-body" id="detailBody"></div>
+      <div class="detail-footer" id="detailFooter">
+        <button class="button button--dark" type="button" data-close-dialog>关闭</button>
+      </div>
+    </article>
+  </dialog>
+</body>
+</html>

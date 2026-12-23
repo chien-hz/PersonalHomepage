@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Whiteo® — 文章</title>
+    <link>https://whiteo.studio/</link>
+    <description>Whiteo（白鸥）关于设计、AI、工具与创作的文章。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://whiteo.studio/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>把个人主页做成一件作品</title>
+      <link>https://whiteo.studio/#writing</link>
+      <guid isPermaLink="false">whiteo-article-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
+      <category>设计</category>
+      <description>个人网站不只是简历的另一种排版方式。它更像一个可以走进去的房间。</description>
+    </item>
+    <item>
+      <title>和 AI 一起写代码的第 300 天</title>
+      <link>https://whiteo.studio/#writing</link>
+      <guid isPermaLink="false">whiteo-article-2026-11-02</guid>
+      <pubDate>Mon, 02 Nov 2026 08:00:00 +0800</pubDate>
+      <category>AI</category>
+      <description>AI 不会替我做决定，但它会极大缩短验证决定的时间。</description>
+    </item>
+    <item>
+      <title>我为什么还在做小工具</title>
+      <link>https://whiteo.studio/#writing</link>
+      <guid isPermaLink="false">whiteo-article-2026-10-21</guid>
+      <pubDate>Wed, 21 Oct 2026 08:00:00 +0800</pubDate>
+      <category>产品</category>
+      <description>大工具解决大问题，小工具解决今天的问题。</description>
+    </item>
+    <item>
+      <title>从一句需求到一套界面</title>
+      <link>https://whiteo.studio/#writing</link>
+      <guid isPermaLink="false">whiteo-article-2026-09-06</guid>
+      <pubDate>Sun, 06 Sep 2026 08:00:00 +0800</pubDate>
+      <category>设计</category>
+      <description>把界面当成一句话的翻译。</description>
+    </item>
+  </channel>
+</rss>
